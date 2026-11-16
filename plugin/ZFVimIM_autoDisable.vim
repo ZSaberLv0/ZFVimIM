@@ -26,13 +26,11 @@ call add(s:callback, ['s:asyncomplete_enable', 's:asyncomplete_disable'])
 " coc : https://github.com/neoclide/coc.nvim
 function! s:coc_enable()
     if get(g:, 'ZFVimIM_autoDisable_coc', 1) && exists(':CocEnable')
-        call coc#config('suggest.autoTrigger', 'always')
         CocEnable
     endif
 endfunction
 function! s:coc_disable()
     if get(g:, 'ZFVimIM_autoDisable_coc', 1) && exists(':CocEnable')
-        call coc#config('suggest.autoTrigger', 'none')
         CocDisable
     endif
 endfunction
